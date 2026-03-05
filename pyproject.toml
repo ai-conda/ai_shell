@@ -1,0 +1,17 @@
+[project]
+name = "ai-shell"
+version = "0.1.0"
+description = "将自然语言转换为 Linux 命令的 AI 助手"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "openai>=1.0.0",
+    "click>=8.0.0",
+]
+
+[project.scripts]
+ai = "ai_shell.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
